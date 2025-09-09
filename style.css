@@ -1,0 +1,61 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 40px;
+  background: #f9f9f9;
+}
+
+/* Part 1: CSS Transitions */
+.fancy-btn {
+  padding: 10px 20px;
+  font-size: 18px;
+  border: none;
+  background: #6200ea;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.3s, background 0.3s;
+}
+.fancy-btn:hover {
+  transform: scale(1.1);
+  background: #3700b3;
+}
+
+/* Animated box */
+.box {
+  width: 100px;
+  height: 100px;
+  background: tomato;
+  margin: 20px auto;
+  border-radius: 10px;
+  transition: transform 0.5s;
+}
+
+/* Part 3: Keyframes + JavaScript Control */
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-100px); }
+}
+.animate {
+  animation: bounce 1s ease-in-out;
+}
+
+/* Modal styling */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+}
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  animation: slideIn 0.5s forwards;
+}
+@keyframes slideIn {
+  from { transform: translateY(-200px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
